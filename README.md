@@ -1,22 +1,23 @@
 # Leslie Johnson
 
-I design interfaces that help people know when to trust autonomous systems and when to step in. I design them, build them, and ship them.
+I design the interface that tells a person when to trust an autonomous system and when to step in. I design it, build it, and ship it.
 
-My background combines human-computer interaction at Carnegie Mellon, behavioral science, and field research, with hands-on AI development. I don't just design the interface. I design the relationship between people and the systems built to serve them.
+My focus is **calibrated trust**: relying on a system where it's reliable, and catching it where it isn't.
 
-My focus is **calibrated trust**: people relying on a system exactly as much as its real capability warrants, no more and no less.
+### What I build
 
-### What I Build
-
-* Operator interfaces for autonomous systems that make machine state, confidence, and alerts readable under pressure
-* Agentic pipelines with deliberate human-in-the-loop checkpoints
-* Conversational AI with behavioral guardrails and memory architecture
-* Research and clinical tools that field teams can rely on
+* **Operator interfaces** for autonomous systems that make machine state, confidence, and alerts readable under pressure — [sar-console](https://github.com/lesliejohnson-io/sar-console)
+* **Component libraries for machine state** — a five-state model with colorblind-safe shape encoding, three viewing distances, and motion reserved for faults — [machine-ui](https://github.com/lesliejohnson-io/machine-ui)
+* **Agentic pipelines** with deliberate human-in-the-loop checkpoints
+* **Conversational AI** with behavioral guardrails and memory architecture
+* **Research and clinical tools** that field teams can rely on
 
 ### Currently
 
-**[Calibrate](https://calibrate.lesliejohnson.io/)**: open-source patterns for knowing when to trust the machine, and when to take over.
+**[Calibrate](https://calibrate.lesliejohnson.io/)** — a design standard for human-machine trust. Sixteen patterns, each with a failure incident, the anti-pattern, and an interactive demo.
+
+**[SAR Console](https://sarconsole.lesliejohnson.io/live?at=incident)** — a live operator prototype for a drone search-and-rescue fleet. Opens on the moment the relay drops.
 
 ### Stack
 
-Python · FastAPI · TypeScript · React · Next.js · Tailwind · Claude API · RAG · n8n · Supabase
+Claude API · Next.js · React · TypeScript · Tailwind · LangGraph · Supabase · Python
