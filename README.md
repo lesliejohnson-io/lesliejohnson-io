@@ -7,7 +7,7 @@ My focus is **calibrated trust**: relying on a system where it's reliable, and c
 ### What I build
 
 * **Operator interfaces** for autonomous systems that make machine state, confidence, and alerts readable under pressure: [sar-console](https://github.com/lesliejohnson-io/sar-console)
-* **Component libraries for machine state** — a five-state model with colorblind-safe shape encoding, three viewing distances, and motion reserved for faults: [machine-ui](https://github.com/lesliejohnson-io/machine-ui)
+* **Component libraries for machine state** ⟶ a five-state model with colorblind-safe shape encoding, three viewing distances, and motion reserved for faults: [machine-ui](https://github.com/lesliejohnson-io/machine-ui)
 * **Agentic pipelines** with deliberate human-in-the-loop checkpoints
 * **Conversational AI** with behavioral guardrails and memory architecture
 * **Research and clinical tools** that field teams can rely on
