@@ -14,7 +14,7 @@ My focus is **calibrated trust**: relying on a system where it's reliable, and c
 
 ### Currently
 
-**[Calibrate](https://calibrate.lesliejohnson.io/)** a design standard for human-machine trust. Sixteen patterns, each with a failure incident, the anti-pattern, and an interactive demo.
+**[Calibrate](https://calibrate.lesliejohnson.io/)** a design standard for human-machine trust. Each pattern notes a failure incident, the anti-pattern, and an interactive demo.
 
 **[SAR Console](https://sarconsole.lesliejohnson.io/live?at=incident)** a live operator prototype for a drone search-and-rescue fleet. Opens on the moment the relay drops.
 
