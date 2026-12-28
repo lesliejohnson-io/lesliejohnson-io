@@ -1,6 +1,6 @@
 # Leslie Johnson
 
-I design the interface that tells a person when to trust an autonomous system and when to step in. I design it, build it, and ship it.
+Product designer for physical AI and robotics. I prototype in React so teams can try a behavior before they build it.
 
 My focus is **calibrated trust**: relying on a system where it's reliable, and catching it where it isn't.
 
